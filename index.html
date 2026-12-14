@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Baterías Venancio · Energía en movimiento</title>
+<meta name="claude:search" content="Sitio de Baterías Venancio, en Trenque Lauquen: venta, carga y servicio técnico de baterías para motos, autos, camionetas, camiones, tractores y cortacéspedes, con servicio a domicilio. Muestra el logo, un catálogo por rangos de amperaje y un asistente para elegir la batería, con botón de WhatsApp. Estilo oscuro con rojo, amarillo y verde, parecido a una página comercial de baterías.">
+<meta name="description" content="Venta, cargas y servicio técnico de baterías para motos, autos, camionetas, camiones, tractores y cortacéspedes. 12 meses de garantía. WhatsApp 2392-515040.">
+<meta name="theme-color" content="#121212">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Baterías Venancio · Energía en movimiento">
+<meta property="og:description" content="Baterías para motos, autos, camionetas, camiones y maquinaria. Servicio a domicilio en Trenque Lauquen. 12 meses de garantía.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Baterías Venancio","slogan":"Energía en movimiento","telephone":"+5492392515040","areaServed":"Trenque Lauquen, Buenos Aires, Argentina","description":"Venta, cargas y servicio técnico de baterías a domicilio en Trenque Lauquen."}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{graf:'#121212',panel:'#1b1b1d',line:'#2c2c30',rojo:'#E10600',amar:'#FFD600',verde:'#3FD13A'},fontFamily:{display:['"Barlow Condensed"','Impact','sans-serif'],body:['Barlow','system-ui','sans-serif']}}}}
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"></script>
+<style>
+:root{color-scheme:dark;--bg:#121212;--tx:#f4f4f5;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#121212;z-index:60}
+[x-cloak]{display:none!important}
+.disp{font-family:'Barlow Condensed',Impact,sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
+.grid-bg{background-image:radial-gradient(#2a2a2e 1px,transparent 1px);background-size:14px 14px}
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.js .rv.in{opacity:1;transform:none}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.pulso{animation:pulso 2.2s infinite}
+.meter{transition:width .9s cubic-bezier(.2,.8,.2,1),background-color .6s}
+#progreso{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#E10600,#FFD600,#3FD13A);z-index:70}
+.js .rv{opacity:0;transform:translateY(46px) scale(.96);transition:opacity .85s cubic-bezier(.2,.7,.2,1),transform .85s cubic-bezier(.2,.7,.2,1),clip-path .95s cubic-bezier(.7,0,.2,1)}
+.js .rv.fx-l{transform:translateX(-70px) rotate(-2deg)}
+.js .rv.fx-r{transform:translateX(70px) rotate(2deg)}
+.js .rv.fx-z{transform:scale(.78)}
+.js .rv.fx-w{opacity:1;transform:none;clip-path:inset(-10px 100% -10px -20px)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.fx-w.in{clip-path:inset(-10px -20px -10px -20px)}
+@keyframes aparece{from{opacity:0;transform:translateY(50px) scale(.9)}to{opacity:1;transform:none}}
+.card-in{animation:aparece .7s cubic-bezier(.2,.7,.2,1) both}
+@supports (animation-timeline:view()){.card-in{animation:aparece linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}
+a,button{transition:transform .15s ease}
+a:active,button:active{transform:scale(.97)}
+@media (hover:hover){article{transition:transform .25s ease,border-color .25s ease}article:hover{transform:translateY(-4px);border-color:#FFD600}}
+#glow{will-change:transform}
+header.scrolled{box-shadow:0 8px 24px rgba(0,0,0,.45)}
+@media (prefers-reduced-motion:reduce){.card-in{animation:none}a:active,button:active{transform:none}article:hover{transform:none}}
+.stg{display:none}.js .stg{display:block}
+.vdot{transition:transform .3s,background-color .3s}.vdot.on{background:var(--k);transform:scale(1.7)}
+@media (prefers-reduced-motion:reduce){.js .stg{display:none}.js .slist{display:grid}.js h3.slist{display:block}}
+.cdot{transition:transform .3s,background-color .3s}.cdot.on{background:var(--k);transform:scale(1.7)}
+@media (prefers-reduced-motion:reduce){}
+main h2,main h3{text-align:center}
+main h2+p{margin-left:auto;margin-right:auto;text-align:center}
+#inicio h1,#inicio p{text-align:center;margin-left:auto;margin-right:auto}
+#inicio img{margin-left:auto;margin-right:auto}
+main section.py-14{padding-top:2.5rem;padding-bottom:2.5rem}
+@media (min-width:768px){main section.md\:py-20{padding-top:3.5rem;padding-bottom:3.5rem}}
+@media (max-width:767px){#fabio .rv,#pata .rv>p,#pata .rv>h2{text-align:center}#fabio ul{display:inline-block;text-align:left}}
+html,body{overflow-x:clip}
+:focus-visible{outline:3px solid #FFD600;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.pulso{animation:none}.meter{transition:none}html{scroll-behavior:auto}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="font-body antialiased" x-data="{menu:false}">
+<div id="progreso" aria-hidden="true"></div>
+<a href="#inicio" class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[90] focus:rounded-md focus:bg-amar focus:px-4 focus:py-2 focus:font-semibold focus:text-black">Saltar al contenido</a>
+
+<!-- Header -->
+<header id="top" class="sticky z-50 border-b border-line bg-graf/95 backdrop-blur" style="top:env(safe-area-inset-top,0px)">
+  <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
+    <a href="#inicio" class="disp whitespace-nowrap text-xl text-white sm:text-2xl">Baterías <span class="text-rojo">Venancio</span></a>
+    <nav class="hidden items-center gap-7 text-sm font-medium text-zinc-300 md:flex">
+      <a href="#pata" class="hover:text-amar">Diagnóstico</a>
+      <a href="#asistente" @click.prevent="$dispatch('abrir-asistente')" class="hover:text-amar">Asistente</a>
+      <a href="#tienda" class="hover:text-amar">Catálogo</a>
+      <a href="#marcas" class="hover:text-amar">Marcas</a>
+      <a href="#fabio" class="hover:text-amar">Conocé a Fabio</a>
+      <a href="https://wa.me/5492392515040?text=Hola%20Fabio%2C%20necesito%20una%20bater%C3%ADa" class="rounded-md bg-rojo px-4 py-2 font-semibold text-white hover:bg-red-700">2392-515040</a>
+    </nav>
+    <a href="https://wa.me/5492392515040?text=Hola%20Fabio%2C%20necesito%20una%20bater%C3%ADa" class="ml-auto mr-2 flex h-11 items-center rounded-md bg-[#25D366] px-3 text-sm font-semibold text-black md:hidden">WhatsApp</a>
+    <button class="grid h-11 w-11 place-items-center rounded-md border border-line md:hidden" @click="menu=!menu" :aria-expanded="menu" aria-label="Abrir menú">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div x-cloak x-show="menu" x-transition class="border-t border-line bg-graf px-4 pb-4 md:hidden" @click="menu=false">
+    <a class="block py-3 text-lg" href="#pata">Diagnóstico</a>
+    <a class="block py-3 text-lg" href="#asistente" @click.prevent="$dispatch('abrir-asistente')">Asistente</a>
+    <a class="block py-3 text-lg" href="#tienda">Catálogo</a>
+    <a class="block py-3 text-lg" href="#marcas">Marcas</a>
+    <a class="block py-3 text-lg" href="#fabio">Conocé a Fabio</a>
+  </div>
+</header>
+
+<main>
+<!-- Hero -->
+<section id="inicio" class="grid-bg relative overflow-hidden">
+  <div id="glow" class="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-rojo/20 blur-3xl"></div>
+  <div class="relative z-10 mx-auto max-w-6xl px-4 pb-14 pt-8 md:grid md:grid-cols-2 md:items-center md:gap-10 md:py-20">
+    <div class="rv in">
+      <svg class="logo-svg mx-auto block w-full max-w-md rounded-2xl" viewBox="0 0 800 460" role="img" aria-label="Logo de Baterías Venancio: ventas, cargas y servicio. 12 meses de garantía" xmlns="http://www.w3.org/2000/svg">
+<title>Baterías Venancio: ventas, cargas y servicio. 12 meses de garantía</title>
+<defs>
+<radialGradient id="bv-bg" cx="50%" cy="28%" r="78%"><stop offset="0" stop-color="#2c2c32"/><stop offset=".55" stop-color="#141416"/><stop offset="1" stop-color="#08080a"/></radialGradient>
+<linearGradient id="bv-rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a5a62"/><stop offset="1" stop-color="#1a1a1d"/></linearGradient>
+<linearGradient id="bv-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c4c54"/><stop offset=".5" stop-color="#2a2a2f"/><stop offset="1" stop-color="#17171a"/></linearGradient>
+<linearGradient id="bv-lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#66666f"/><stop offset="1" stop-color="#34343a"/></linearGradient>
+<linearGradient id="bv-top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#70707a"/><stop offset="1" stop-color="#3f3f46"/></linearGradient>
+<linearGradient id="bv-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#232327"/><stop offset="1" stop-color="#0a0a0c"/></linearGradient>
+<linearGradient id="bv-pr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a0400"/><stop offset=".3" stop-color="#ff6a5c"/><stop offset=".62" stop-color="#e10600"/><stop offset="1" stop-color="#730300"/></linearGradient>
+<linearGradient id="bv-pg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a3a41"/><stop offset=".3" stop-color="#bcbcc5"/><stop offset=".62" stop-color="#7d7d86"/><stop offset="1" stop-color="#36363c"/></linearGradient>
+<linearGradient id="bv-cr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5a4d"/><stop offset="1" stop-color="#bd0500"/></linearGradient>
+<linearGradient id="bv-ca" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe960"/><stop offset="1" stop-color="#e8ad00"/></linearGradient>
+<linearGradient id="bv-cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#85f77a"/><stop offset="1" stop-color="#24a021"/></linearGradient>
+<linearGradient id="bv-bolt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffe14d"/></linearGradient>
+<linearGradient id="bv-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b4b4bd"/></linearGradient>
+<linearGradient id="bv-r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5d50"/><stop offset=".5" stop-color="#e10600"/><stop offset="1" stop-color="#a60400"/></linearGradient>
+<linearGradient id="bv-badge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#72f266"/><stop offset=".55" stop-color="#3FD13A"/><stop offset="1" stop-color="#24a021"/></linearGradient>
+<linearGradient id="bv-fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<mask id="bv-m"><rect x="60" y="80" width="190" height="80" fill="url(#bv-fade)"/></mask>
+<filter id="bv-b7" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter>
+<filter id="bv-b4" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect x="1" y="1" width="798" height="458" rx="28" fill="url(#bv-bg)" stroke="url(#bv-rim)" stroke-width="2"/>
+<g mask="url(#bv-m)" stroke-linecap="round" stroke-width="10"><line x1="70" y1="96" x2="240" y2="96" stroke="#E10600"/><line x1="110" y1="122" x2="240" y2="122" stroke="#FFD600"/><line x1="150" y1="148" x2="240" y2="148" stroke="#3FD13A"/></g>
+<ellipse cx="400" cy="203" rx="165" ry="7" fill="#E10600" opacity=".3" filter="url(#bv-b4)"/>
+<ellipse cx="398" cy="202" rx="185" ry="9" fill="#000" opacity=".75" filter="url(#bv-b4)"/>
+<polygon points="520,70 550,48 550,168 520,190" fill="url(#bv-side)"/>
+<polygon points="250,70 280,48 550,48 520,70" fill="url(#bv-top)"/>
+<line x1="280" y1="48.5" x2="550" y2="48.5" stroke="#8a8a94" stroke-opacity=".5"/>
+<path d="M299 36v22a19 6.5 0 0 0 38 0V36Z" fill="url(#bv-pr)"/><ellipse cx="318" cy="36" rx="19" ry="6.5" fill="#ff4a3d" stroke="#7a0300" stroke-width="1.2"/><path d="M313 36h10M318 33v6" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M457 36v22a19 6.5 0 0 0 38 0V36Z" fill="url(#bv-pg)"/><ellipse cx="476" cy="36" rx="19" ry="6.5" fill="#a4a4ad" stroke="#4a4a52" stroke-width="1.2"/><path d="M471 36h10" stroke="#1a1a1d" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="250" y="70" width="270" height="120" rx="5" fill="url(#bv-front)"/>
+<path d="M250 75a5 5 0 0 1 5-5h260a5 5 0 0 1 5 5v17H250Z" fill="url(#bv-lid)"/>
+<line x1="250" y1="92" x2="520" y2="92" stroke="#0c0c0e" stroke-width="2"/>
+<line x1="252" y1="70.8" x2="518" y2="70.8" stroke="#9a9aa4" stroke-opacity=".7"/>
+<line x1="520" y1="70" x2="520" y2="190" stroke="#8a8a94" stroke-opacity=".35" stroke-width="1.5"/>
+<rect x="258" y="98" width="254" height="86" rx="6" fill="#0e0e10" stroke="#2c2c31"/>
+<g filter="url(#bv-b7)" opacity=".75"><path d="M270 178 290 104h66l-20 74Z" fill="#E10600"/><path d="M346 178 366 104h66l-20 74Z" fill="#FFD600"/><path d="M422 178 442 104h66l-20 74Z" fill="#3FD13A"/></g>
+<path d="M270 178 290 104h66l-20 74Z" fill="url(#bv-cr)"/><path d="M346 178 366 104h66l-20 74Z" fill="url(#bv-ca)"/><path d="M422 178 442 104h66l-20 74Z" fill="url(#bv-cg)"/>
+<g fill="#fff" opacity=".22"><path d="M290 104h66l-6 22h-66Z"/><path d="M366 104h66l-6 22h-66Z"/><path d="M442 104h66l-6 22h-66Z"/></g>
+<polygon points="402,84 362,138 386,138 374,186 418,122 394,122" fill="#FFD600" filter="url(#bv-b7)" opacity=".9"/>
+<polygon points="402,84 362,138 386,138 374,186 418,122 394,122" fill="url(#bv-bolt)" stroke="#0d0d0e" stroke-width="5" paint-order="stroke" stroke-linejoin="round"/>
+<g font-family="'Barlow Condensed',Impact,sans-serif" font-style="italic" font-weight="800" text-anchor="middle">
+<text x="400" y="278" font-size="78" fill="#000" textLength="330" lengthAdjust="spacingAndGlyphs" transform="translate(0.0,5.0)" opacity=".55">BATERÍAS</text>
+<text x="400" y="278" font-size="78" fill="url(#bv-w)" textLength="330" lengthAdjust="spacingAndGlyphs">BATERÍAS</text>
+<text x="400" y="384" font-size="128" fill="#2e0100" textLength="540" lengthAdjust="spacingAndGlyphs" transform="translate(6.6,9.0)">VENANCIO</text>
+<text x="400" y="384" font-size="128" fill="#400200" textLength="540" lengthAdjust="spacingAndGlyphs" transform="translate(5.5,7.5)">VENANCIO</text>
+<text x="400" y="384" font-size="128" fill="#530200" textLength="540" lengthAdjust="spacingAndGlyphs" transform="translate(4.4,6.0)">VENANCIO</text>
+<text x="400" y="384" font-size="128" fill="#650300" textLength="540" lengthAdjust="spacingAndGlyphs" transform="translate(3.3,4.5)">VENANCIO</text>
+<text x="400" y="384" font-size="128" fill="#780300" textLength="540" lengthAdjust="spacingAndGlyphs" transform="translate(2.2,3.0)">VENANCIO</text>
+<text x="400" y="384" font-size="128" fill="#8a0400" textLength="540" lengthAdjust="spacingAndGlyphs" transform="translate(1.1,1.5)">VENANCIO</text>
+<text x="400" y="384" font-size="128" fill="url(#bv-r)" textLength="540" lengthAdjust="spacingAndGlyphs">VENANCIO</text>
+<g font-size="30" fill="#d4d4d8"><text x="243" y="432" textLength="90" lengthAdjust="spacingAndGlyphs">VENTAS</text><text x="388" y="432" textLength="90" lengthAdjust="spacingAndGlyphs">CARGAS</text><text x="544" y="432" textLength="118" lengthAdjust="spacingAndGlyphs">SERVICIO</text></g>
+<g transform="rotate(-6 685 82)"><rect x="606" y="40" width="162" height="84" rx="14" fill="#125016" transform="translate(0,6)"/><rect x="606" y="40" width="162" height="84" rx="14" fill="url(#bv-badge)"/><path d="M620 40h134a14 14 0 0 1 14 14v8H606v-8a14 14 0 0 1 14-14Z" fill="#fff" opacity=".24"/><text x="687" y="82" font-size="42" fill="#0d0d0e" textLength="130" lengthAdjust="spacingAndGlyphs">12 MESES</text><text x="687" y="112" font-size="26" fill="#0d0d0e" textLength="130" lengthAdjust="spacingAndGlyphs">DE GARANTÍA</text></g>
+</g>
+<circle cx="315" cy="422" r="5" fill="#E10600"/><circle cx="459" cy="422" r="5" fill="#FFD600"/>
+</svg>
+    </div>
+    <div class="mt-8 md:mt-0">
+      <h1 class="disp text-5xl text-white sm:text-6xl md:text-7xl">Energía <span class="text-verde">en movimiento</span></h1>
+      <p class="mt-5 max-w-md text-lg text-zinc-300">Si tu vehículo no arranca, vamos hasta donde estés. Servicio a domicilio en Trenque Lauquen: diagnóstico rápido, cambio en el momento y 12 meses de garantía.</p>
+      <div class="mt-7 flex flex-col gap-3 sm:flex-row">
+        <a href="https://wa.me/5492392515040?text=Hola%20Fabio%2C%20mi%20veh%C3%ADculo%20no%20arranca%20y%20necesito%20una%20bater%C3%ADa" class="flex min-h-[56px] items-center justify-center gap-2 rounded-lg bg-[#25D366] px-6 text-lg font-semibold text-black">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.2-.7-2.700-1.100-4.400-3.900-4.600-4.100-.1-.2-1-1.300-1-2.500s.6-1.800.9-2.100c.2-.2.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.3.400-.4.400c-.1.100-.3.300-.1.600.2.300.7 1.200 1.500 1.900 1 .9 1.900 1.200 2.200 1.300.3.100.4.100.6-.1l.8-1c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.400Z"/></svg>
+          Escribinos por WhatsApp
+        </a>
+        <a href="#asistente" @click.prevent="$dispatch('abrir-asistente')" class="flex min-h-[56px] items-center justify-center rounded-lg border-2 border-amar px-6 text-lg font-semibold text-amar hover:bg-amar hover:text-black">Diagnóstico con el asistente</a>
+      </div>
+      <p class="mt-5 text-sm text-zinc-400">Atención puerta a puerta en Trenque Lauquen · Ventas, cargas y servicio técnico</p>
+    </div>
+  </div>
+</section>
+
+<section class='border-b border-line bg-graf'><div class='mx-auto grid max-w-6xl grid-cols-2 gap-4 px-4 py-6 text-center sm:grid-cols-4'><div><p class='disp text-2xl text-verde'>12 meses</p><p class='text-xs text-zinc-400'>de garantía</p></div><div><p class='disp text-2xl text-amar'>A domicilio</p><p class='text-xs text-zinc-400'>en Trenque Lauquen</p></div><div><p class='disp text-xl text-white sm:text-2xl'>Moura · Sermat</p><p class='text-xs text-zinc-400'>y otras marcas de primera línea</p></div><div><p class='disp text-xl text-rojo sm:text-2xl'>Asesoramiento</p><p class='text-xs text-zinc-400'>directo con Fabio</p></div></div></section>
+
+<!-- Asistente -->
+<div id='asistente' x-data='asistente()' @abrir-asistente.window='abierto=true' @keydown.escape.window='abierto=false'>
+<button x-show='!abierto' @click='abierto=true' class='fixed z-50 flex h-14 w-14 items-center justify-center gap-2 rounded-full bg-amar font-semibold text-black shadow-lg sm:w-auto sm:px-5' style='right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 92px)' aria-label='Abrir asistente de Fabio'><svg width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.2'><path d='M21 12a8 8 0 0 1-11.600 7.100L4 20l1-4.600A8 8 0 1 1 21 12Z'/></svg><span class='hidden sm:inline'>Asistente</span></button>
+<div x-cloak x-show='abierto' x-transition.opacity class='fixed inset-0 z-[70] bg-black/60' @click='abierto=false'></div>
+<div x-cloak x-show='abierto' x-transition class='fixed inset-x-3 z-[80] flex flex-col overflow-hidden rounded-2xl border border-line bg-panel shadow-2xl sm:inset-x-auto sm:right-4 sm:w-[420px]' style='bottom:calc(env(safe-area-inset-bottom,0px) + 12px);max-height:min(86vh,700px)' role='dialog' aria-label='Asistente de Fabio'>
+<div class='flex items-center justify-between border-b border-line px-4 py-3'><div><p class='disp text-2xl text-white'>Asistente de Fabio</p><p class='text-xs text-zinc-400'>Así Fabio llega con la batería correcta</p></div><button @click='abierto=false' aria-label='Cerrar' class='grid h-11 w-11 place-items-center rounded-md border border-line'>✕</button></div>
+<div class='overflow-y-auto p-4'>
+<p class='mb-4 text-sm text-zinc-300' x-show='paso===0'>Hola, soy el asistente de Fabio. Contame qué vehículo se quedó sin batería y se lo paso con todos los datos.</p>
+<div>
+<div class='mb-5 h-1.5 overflow-hidden rounded-full bg-line'><div class='meter h-full bg-verde' :style='"width:"+Math.round(Math.min(paso,6)/6*100)+"%"'></div></div>
+<div x-show='paso===0' x-cloak><p class='text-xl font-semibold text-white'>¿Qué vehículo se quedó sin batería?</p><div class='mt-4 grid gap-2 sm:grid-cols-2'><template x-for='t in tipos'><button class='min-h-[52px] rounded-lg border border-line bg-graf px-4 text-left font-medium hover:border-amar' @click='elegir("tipo",t)' x-text='t'></button></template></div></div>
+<template x-if='campos[paso]'><div><p class='text-xl font-semibold text-white' x-text='preg()'></p><input class='mt-4 min-h-[52px] w-full rounded-lg border border-line bg-graf px-4 text-lg text-white placeholder-zinc-500' :list='campos[paso].list?"dl":null' :inputmode='campos[paso].num?"numeric":"text"' :placeholder='ph()' x-model='d[campos[paso].k]' @keydown.enter='avanzar()' autocomplete='off'><button class='mt-3 min-h-[52px] w-full rounded-lg bg-amar font-semibold text-black' @click='avanzar()' x-text='campos[paso].opt?"Continuar":"Siguiente"'></button></div></template>
+<datalist id='dl'><template x-for='o in opciones' :key='o'><option :value='o'></template></datalist>
+<div x-show='paso===4' x-cloak><p class='text-xl font-semibold text-white' x-text='"¿Qué le pasa a tu "+(T[d.tipo]||T.Auto).n+"?"'></p><div class='mt-4 grid gap-2'><template x-for='t in problemas'><button class='min-h-[52px] rounded-lg border border-line bg-graf px-4 text-left font-medium hover:border-amar' @click='elegir("problema",t)' x-text='t'></button></template></div></div>
+<template x-if='paso===6'><div><p class='disp text-3xl text-verde'>Listo, esto le llega a Fabio</p><dl class='mt-4 space-y-2 text-zinc-200'><div><dt class='text-sm text-zinc-400'>Vehículo</dt><dd class='font-semibold' x-text='d.tipo+" "+d.marca+" "+d.modelo+" "+d.anio'></dd></div><div><dt class='text-sm text-zinc-400'>Problema</dt><dd class='font-semibold' x-text='d.problema'></dd></div><div x-show='d.zona'><dt class='text-sm text-zinc-400'>Ubicación</dt><dd class='font-semibold' x-text='d.zona'></dd></div><div><dt class='text-sm text-zinc-400'>Batería orientativa</dt><dd class='font-semibold' x-text='rec'></dd></div></dl><p class='mt-2 text-xs text-zinc-500'>Orientativo: Fabio confirma la medida exacta antes de ir.</p><a :href='link' class='mt-5 flex min-h-[56px] items-center justify-center rounded-lg bg-[#25D366] px-5 text-lg font-semibold text-black'>Enviar a Fabio por WhatsApp</a><div class='mt-3 flex gap-3'><a href='#tienda' @click='abierto=false' class='flex min-h-[48px] flex-1 items-center justify-center rounded-lg border border-line'>Ver catálogo</a><button class='min-h-[48px] flex-1 rounded-lg border border-line' @click='reiniciar()'>Empezar de nuevo</button></div></div></template>
+<p class='mt-3 text-sm text-rojo' x-show='err' x-text='err' x-cloak></p>
+<button class='mt-4 min-h-[44px] text-sm text-zinc-400' x-show='paso>0&&paso<6' x-cloak @click='atras()'>← Volver</button>
+</div></div></div></div>
+
+<!-- Dolor / solución -->
+<section id="pata" class="border-y border-line bg-panel">
+  <div class="mx-auto max-w-6xl px-4 py-14 md:grid md:grid-cols-2 md:gap-12 md:py-20">
+    <div class="rv">
+      <h2 class="disp text-4xl text-white sm:text-5xl">¿Te quedaste <span class="text-rojo">a pata</span>?</h2>
+      <p class="mt-4 max-w-md text-zinc-300">Anoche andaba bien y hoy, al girar la llave, solo se oye un clic. Las baterías no avisan: se cortan de golpe. Nosotros te sacamos de ahí.</p>
+      <ol class="mt-6 space-y-3 text-zinc-200">
+        <li class="flex gap-3"><span class="mt-1 h-3 w-3 shrink-0 rounded-full bg-amar"></span>Nos escribís por WhatsApp con marca y modelo.</li>
+        <li class="flex gap-3"><span class="mt-1 h-3 w-3 shrink-0 rounded-full bg-amar"></span>Vamos hasta donde estás y analizamos el arranque.</li>
+        <li class="flex gap-3"><span class="mt-1 h-3 w-3 shrink-0 rounded-full bg-amar"></span>Cambiamos la batería ahí mismo y seguís tu camino.</li>
+      </ol>
+    </div>
+    <div class="rv mt-10 rounded-2xl border border-line bg-graf p-5 md:mt-0" x-data="{ok:false}">
+      <p class="text-sm text-zinc-400">Tensión de la batería en reposo</p>
+      <p class="disp mt-1 text-6xl" :class="ok?'text-verde':'text-rojo'" x-text="ok?'12,7 V':'9,8 V'"></p>
+      <div class="mt-4 h-4 overflow-hidden rounded-full bg-line" role="img" :aria-label="ok?'Batería nueva, carga completa':'Batería agotada'">
+        <div class="meter h-full rounded-full" :class="ok?'bg-verde':'bg-rojo'" :style="ok?'width:96%':'width:22%'"></div>
+      </div>
+      <p class="mt-3 min-h-[3rem] text-zinc-300" x-text="ok?'Con batería nueva el motor arranca al primer giro.':'Por debajo de 12 V el motor ya no arranca con fuerza.'"></p>
+      <button @click="ok=!ok" class="mt-3 min-h-[48px] w-full rounded-lg bg-amar px-5 font-semibold text-black" x-text="ok?'Volver a la batería agotada':'Ver con batería nueva'"></button>
+    </div>
+  </div>
+</section>
+
+<!-- Catálogo -->
+<section id="servicios" class="mx-auto max-w-6xl px-4 py-10"><div class="rv grid gap-3 rounded-2xl border border-line p-5 text-center sm:grid-cols-3">
+    <div><p class="disp text-3xl text-rojo">Ventas</p><p class="text-sm text-zinc-400">Con instalación a domicilio</p></div>
+    <div><p class="disp text-3xl text-amar">Cargas</p><p class="text-sm text-zinc-400">Recargamos tu batería</p></div>
+    <div><p class="disp text-3xl text-verde">Servicio</p><p class="text-sm text-zinc-400">Análisis de arranque donde estés</p></div>
+  </div>
+</section>
+
+<!-- Tienda -->
+<section id='tienda' class='mx-auto max-w-6xl px-4 py-14 md:py-20'>
+<h2 class='disp text-4xl text-white sm:text-5xl'>Catálogo de baterías</h2>
+<p class='mt-3 text-zinc-300'>Todas las medidas, de 45 Ah a 180 Ah (12 V). Trabajamos todos los modelos y sus equivalencias: si tenés el código de tu batería actual, te conseguimos la equivalente.</p>
+<div class='mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4'>
+<div class='rv rounded-2xl border border-line bg-panel p-4'><p class='disp text-3xl text-verde'>45–60 Ah</p><p class='mt-1 text-sm text-zinc-300'>Autos chicos y medianos. Medidas habituales: 12x45, 12x55, 12x60.</p><a href='https://wa.me/5492392515040?text=Hola%20Fabio%2C%20busco%20una%20bater%C3%ADa%20de%2045%20a%2060%20Ah%20%2812%20V%29' class='mt-3 flex min-h-[44px] items-center justify-center rounded-lg bg-[#25D366] text-sm font-semibold text-black'>Consultar a Fabio</a></div>
+<div class='rv rounded-2xl border border-line bg-panel p-4'><p class='disp text-3xl text-amar'>65–80 Ah</p><p class='mt-1 text-sm text-zinc-300'>Autos medianos y grandes, utilitarios livianos. Medidas habituales: 12x65, 12x75, 12x80.</p><a href='https://wa.me/5492392515040?text=Hola%20Fabio%2C%20busco%20una%20bater%C3%ADa%20de%2065%20a%2080%20Ah%20%2812%20V%29' class='mt-3 flex min-h-[44px] items-center justify-center rounded-lg bg-[#25D366] text-sm font-semibold text-black'>Consultar a Fabio</a></div>
+<div class='rv rounded-2xl border border-line bg-panel p-4'><p class='disp text-3xl text-rojo'>90–110 Ah</p><p class='mt-1 text-sm text-zinc-300'>Camionetas, utilitarios y diésel. Medidas habituales: 12x90, 12x95, 12x110.</p><a href='https://wa.me/5492392515040?text=Hola%20Fabio%2C%20busco%20una%20bater%C3%ADa%20de%2090%20a%20110%20Ah%20%2812%20V%29' class='mt-3 flex min-h-[44px] items-center justify-center rounded-lg bg-[#25D366] text-sm font-semibold text-black'>Consultar a Fabio</a></div>
+<div class='rv rounded-2xl border border-line bg-panel p-4'><p class='disp text-3xl text-white'>120–180 Ah</p><p class='mt-1 text-sm text-zinc-300'>Camiones, maquinaria y trabajo pesado. Medidas habituales: 12x150, 12x180.</p><a href='https://wa.me/5492392515040?text=Hola%20Fabio%2C%20busco%20una%20bater%C3%ADa%20de%20120%20a%20180%20Ah%20%2812%20V%29' class='mt-3 flex min-h-[44px] items-center justify-center rounded-lg bg-[#25D366] text-sm font-semibold text-black'>Consultar a Fabio</a></div>
+</div>
+<h3 class='slist disp mt-10 text-3xl text-white sm:text-4xl'>¿Para qué la necesitás?</h3>
+<div class='slist mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3'>
+<div class='rv rounded-2xl border border-line bg-panel p-4'><h3 class='disp text-2xl text-white'>Motos</h3><p class='mt-1 text-sm text-zinc-300'>Todas las cilindradas, desde 110 cc hasta alta cilindrada.</p><a href='https://wa.me/5492392515040?text=Hola%20Fabio%2C%20busco%20una%20bater%C3%ADa%20para%20mi%20moto' class='mt-3 flex min-h-[44px] items-center justify-center rounded-lg bg-[#25D366] text-sm font-semibold text-black'>Consultar a Fabio</a></div>
+<div class='rv rounded-2xl border border-line bg-panel p-4'><h3 class='disp text-2xl text-white'>Moto de agua</h3><p class='mt-1 text-sm text-zinc-300'>Baterías para motos de agua y equipos náuticos livianos.</p><a href='https://wa.me/5492392515040?text=Hola%20Fabio%2C%20busco%20una%20bater%C3%ADa%20para%20una%20moto%20de%20agua' class='mt-3 flex min-h-[44px] items-center justify-center rounded-lg bg-[#25D366] text-sm font-semibold text-black'>Consultar a Fabio</a></div>
+<div class='rv rounded-2xl border border-line bg-panel p-4'><h3 class='disp text-2xl text-white'>Autos</h3><p class='mt-1 text-sm text-zinc-300'>Nafteros, diésel y con start-stop.</p><a href='https://wa.me/5492392515040?text=Hola%20Fabio%2C%20busco%20una%20bater%C3%ADa%20para%20mi%20auto' class='mt-3 flex min-h-[44px] items-center justify-center rounded-lg bg-[#25D366] text-sm font-semibold text-black'>Consultar a Fabio</a></div>
+<div class='rv rounded-2xl border border-line bg-panel p-4'><h3 class='disp text-2xl text-white'>Camionetas</h3><p class='mt-1 text-sm text-zinc-300'>Pick-ups y utilitarios, naftas y diésel.</p><a href='https://wa.me/5492392515040?text=Hola%20Fabio%2C%20busco%20una%20bater%C3%ADa%20para%20mi%20camioneta' class='mt-3 flex min-h-[44px] items-center justify-center rounded-lg bg-[#25D366] text-sm font-semibold text-black'>Consultar a Fabio</a></div>
+<div class='rv rounded-2xl border border-line bg-panel p-4'><h3 class='disp text-2xl text-white'>Camiones</h3><p class='mt-1 text-sm text-zinc-300'>Alta capacidad para vehículos pesados y trabajo continuo.</p><a href='https://wa.me/5492392515040?text=Hola%20Fabio%2C%20busco%20una%20bater%C3%ADa%20para%20un%20cami%C3%B3n' class='mt-3 flex min-h-[44px] items-center justify-center rounded-lg bg-[#25D366] text-sm font-semibold text-black'>Consultar a Fabio</a></div>
+<div class='rv rounded-2xl border border-line bg-panel p-4'><h3 class='disp text-2xl text-white'>Tractor y cortacésped</h3><p class='mt-1 text-sm text-zinc-300'>Medidas especiales para maquinaria agrícola y de jardín.</p><a href='https://wa.me/5492392515040?text=Hola%20Fabio%2C%20busco%20una%20bater%C3%ADa%20para%20un%20tractor%20o%20cortac%C3%A9sped' class='mt-3 flex min-h-[44px] items-center justify-center rounded-lg bg-[#25D366] text-sm font-semibold text-black'>Consultar a Fabio</a></div>
+</div>
+</section>
+
+<!-- Marcas -->
+<section id="marcas" class="border-y border-line bg-panel">
+  <div class="mx-auto max-w-6xl px-4 py-14">
+    <h2 class="disp rv text-4xl text-white sm:text-5xl">Marcas en las que podés confiar</h2>
+    <div class="rv mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-6">
+      <div class="grid aspect-[3/2] place-items-center rounded-xl border border-amar bg-graf disp text-2xl text-white">Willard</div>
+      <div class="grid aspect-[3/2] place-items-center rounded-xl border border-amar bg-graf disp text-2xl text-white">Moura</div>
+      <div class="grid aspect-[3/2] place-items-center rounded-xl border border-amar bg-graf disp text-2xl text-white">Megabat</div>
+      <div class="grid aspect-[3/2] place-items-center rounded-xl border border-amar bg-graf disp text-2xl text-white">Risttone</div>
+      <div class="grid aspect-[3/2] place-items-center rounded-xl border border-amar bg-graf disp text-2xl text-white">Sermat</div>
+      <div class="grid aspect-[3/2] place-items-center rounded-xl border border-dashed border-line text-sm text-zinc-500">Y más</div>
+    </div>
+    
+    <p class="mt-5 flex items-center gap-3 text-zinc-300"><span class="grid h-10 w-10 place-items-center rounded-full bg-verde font-bold text-black">12</span>meses de garantía en cada batería que vendemos.</p>
+  </div>
+</section>
+
+<!-- Conocé a Fabio -->
+<section id="fabio" class="mx-auto max-w-2xl px-4 py-14 text-center md:py-20">
+  <div class="rv">
+    <h2 class="disp text-4xl text-white sm:text-5xl">Conocé a <span class="text-amar">Fabio</span></h2>
+    <p class="mt-4 max-w-md text-lg text-zinc-300">Atención personalizada, de persona a persona. Fabio va hasta donde estés, revisa tu batería y te dice con claridad si se carga o hay que cambiarla.</p>
+    <ul class="mt-5 inline-block space-y-2 text-left text-zinc-200">
+      <li class="flex gap-3"><span class="mt-2 h-2.5 w-2.5 shrink-0 rounded-full bg-verde"></span>Servicio a domicilio en Trenque Lauquen</li>
+      <li class="flex gap-3"><span class="mt-2 h-2.5 w-2.5 shrink-0 rounded-full bg-verde"></span>Asesoramiento directo, sin vueltas</li>
+      <li class="flex gap-3"><span class="mt-2 h-2.5 w-2.5 shrink-0 rounded-full bg-verde"></span>12 meses de garantía</li>
+    </ul>
+    <a href="https://wa.me/5492392515040?text=Hola%20Fabio%2C%20necesito%20que%20vengas%20a%20revisar%20mi%20bater%C3%ADa" class="mt-6 inline-flex min-h-[52px] items-center justify-center rounded-lg bg-[#25D366] px-6 font-semibold text-black">Pedir que Fabio vaya a mi casa</a>
+  </div>
+</section>
+
+<!-- CTA final -->
+<section class="bg-rojo">
+  <div class="mx-auto max-w-6xl px-4 py-12 text-center">
+    <h2 class="disp text-4xl text-white sm:text-5xl">No esperes a quedarte parado</h2>
+    <p class="mt-3 text-white/90">Escribile a Fabio ahora: 2392-515040</p>
+    <a href="https://wa.me/5492392515040?text=Hola%20Fabio%2C%20quiero%20consultar%20por%20una%20bater%C3%ADa" class="mt-6 inline-flex min-h-[56px] items-center justify-center rounded-lg bg-graf px-8 text-lg font-semibold text-white">Hablar por WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer class="px-4 py-8 pb-28 text-center text-sm text-zinc-500">
+  <p class="disp text-xl text-zinc-300">Baterías Venancio · Energía en movimiento</p>
+  <p class="mt-1">Servicio a domicilio en Trenque Lauquen · WhatsApp 2392-515040</p>
+  <!-- Redes -->
+  <div class="mt-5 flex items-center justify-center gap-3">
+    <a href="https://www.instagram.com/bateriasvenancio.tl" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Baterías Venancio" class="flex min-h-[48px] items-center gap-2 rounded-lg border border-line px-4 text-zinc-300"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</a>
+    <a href="https://www.facebook.com/Bateriasvenanancio.tl" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Baterías Venancio" class="flex min-h-[48px] items-center gap-2 rounded-lg border border-line px-4 text-zinc-300"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8.500c0-.300.200-.500.500-.500Z"/></svg>Facebook</a>
+  </div>
+  <p class="mt-2 text-xs">Instagram: @bateriasvenancio.tl<br>Facebook: Bateriasvenanancio.tl</p>
+  <p class="mt-6 text-xs text-zinc-600">© 2026 Baterías Venancio. Todos los derechos reservados.</p>
+</footer>
+
+<!-- WhatsApp flotante -->
+<a href="https://wa.me/5492392515040?text=Hola%20Fabio%2C%20necesito%20ayuda%20con%20mi%20bater%C3%ADa" aria-label="Escribir por WhatsApp" class="pulso fixed z-50 grid h-16 w-16 place-items-center rounded-full bg-[#25D366] text-black" style="right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 16px)">
+  <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.2-.7-2.700-1.100-4.400-3.900-4.600-4.100-.1-.2-1-1.300-1-2.500s.6-1.800.9-2.100c.2-.2.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.3.400-.4.400c-.1.100-.3.300-.1.600.2.300.7 1.200 1.500 1.900 1 .9 1.900 1.200 2.200 1.300.3.100.4.100.6-.1l.8-1c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.400Z"/></svg>
+</a>
+
+<script>
+document.addEventListener('alpine:init',function(){
+Alpine.data('asistente',function(){return{abierto:false,paso:0,err:'',
+T:{'Moto':{n:'moto',ej:['Honda','CRF 250R','2019'],ms:['Honda','Yamaha','Motomel','Zanella','Corven','Gilera','Suzuki','Kawasaki','KTM','Beta'],md:['CRF 250R','CRF 250F','XR 150L','XR 250 Tornado','Wave 110','CB 190R','FZ 25','XTZ 125','Skua 150','Triax 150']},'Auto':{n:'auto',ej:['Volkswagen','Gol Trend','2015'],ms:['Volkswagen','Fiat','Chevrolet','Ford','Renault','Peugeot','Citroën','Toyota','Nissan','Honda'],md:['Gol Trend','Polo','Cronos','Palio','Onix','Corsa','Fiesta','Clio','208','Etios']},'Camioneta':{n:'camioneta',ej:['Toyota','Hilux','2018'],ms:['Toyota','Ford','Volkswagen','Chevrolet','Fiat','Renault','Nissan','Peugeot'],md:['Hilux','Ranger','Amarok','S10','Toro','Frontier','Saveiro','Kangoo']},'Camión':{n:'camión',ej:['Mercedes-Benz','Atego 1726','2012'],ms:['Mercedes-Benz','Scania','Iveco','Volkswagen','Ford','Volvo','Agrale'],md:['1114','Atego 1726','Accelo 815','L 1620','Cargo 1722','Tector','Constellation 24.280','R 440']},'Tractor o cortacésped':{n:'máquina',ej:['John Deere','5078E','2016'],ms:['John Deere','Massey Ferguson','Case IH','New Holland','Pauny','Husqvarna','Stihl','Honda'],md:['5078E','MF 290','Puma 140','TD 80','Pauny 280','Ride on 42 pulgadas']}},
+preg:function(){var c=this.campos[this.paso];if(!c)return '';var n=(this.T[this.d.tipo]||this.T.Auto).n;if(c.k==='marca')return '¿Qué marca de '+n+' es?';if(c.k==='modelo')return '¿Qué modelo de '+n+' es?';if(c.k==='anio')return '¿De qué año es tu '+n+'?';return c.q},
+ph:function(){var c=this.campos[this.paso];if(!c)return '';var t=this.T[this.d.tipo]||this.T.Auto;if(c.k==='marca')return 'Ej: '+t.ej[0];if(c.k==='modelo')return 'Ej: '+t.ej[1];if(c.k==='anio')return 'Ej: '+t.ej[2];return c.ph},
+B:{'Moto':{'Honda':'Wave 110|Biz 125|CG 125|CG 150 Titan|CB 125F|CB 190R|CB 250 Twister|CB 300F|CB 500F|XR 150L|XR 190L|XR 250 Tornado|XRE 190|XRE 300|CRF 230F|CRF 250F|CRF 250R|CRF 450R|CRF 450RX|Elite 125|PCX 160|Transalp XL750|Africa Twin|NC 750X','Yamaha':'Crypton 110|YBR 125|FZ 15|FZ 25|FZ-S FI|YZF R15|YZF R3|MT-03|MT-07|MT-09|XTZ 125|XTZ 150|XTZ 250|Ténéré 250|Ténéré 700|YZ 125|YZ 250F|YZ 450F|WR 250F|NMAX 155|XMAX 300|Fazer 250','Suzuki':'AX 100|GN 125|GSX 125|Gixxer 150|Gixxer 250|GSX-R150|GSX-S150|GSX-S750|GSX-S1000|V-Strom 250|V-Strom 650|V-Strom 1050|DR 650|DR-Z 400|RM-Z 250|RM-Z 450|Burgman 125|Burgman 400|VanVan 125|Intruder 150|Hayabusa','Motomel':'Blitz 110|Blitz 125|Max 110|DLX 110|CG 150 S2|Strato Euro 150|Sirius 150|Skua 150|Skua 200|Skua 250|Tcp 200|XMM 250|Motard 125','Zanella':'ZB 110|ZT 110|Due 125|RX 150|RX 200|ZR 150|Styler 150|Sapucai 150|Patagonian Eagle 250','Corven':'Energy 110|Mirage 110|Mirage 150|Hunter 150|Hunter 200|Expert 150|Triax 150|Triax 200|TXR 150|TXR 200|Terrain 250','Gilera':'Smash 110|VC 125|VC 150|VC 200|Sahel 150','Kawasaki':'Ninja 250|Ninja 300|Ninja 400|Ninja ZX-6R|Z400|Z650|Z900|Versys 300|Versys 650|KLX 150|KLX 230|KX 250|KX 450|Vulcan S','KTM':'Duke 200|Duke 250|Duke 390|Duke 790|Adventure 390|Adventure 790|Adventure 890|EXC 250|EXC 300|SX 125|SX 250|SX-F 250|SX-F 450|RC 200|RC 390','Beta':'RR 125|RR 250|RR 300|RR 390|RR 430|RR 480|Xtrainer 250|Xtrainer 300|Alp 4.0','Bajaj':'Rouser NS 125|Rouser NS 160|Rouser NS 200|Rouser AS 200|Rouser RS 200|Dominar 250|Dominar 400|Boxer CT 100','Royal Enfield':'Classic 350|Hunter 350|Meteor 350|Himalayan|Interceptor 650|Continental GT 650|Scram 411','Benelli':'TNT 15|TNT 25|TNT 300|TNT 600|Leoncino 250|Leoncino 500|TRK 251|TRK 502|TRK 702|Imperiale 400|502C','Mondial':'LD 110|LD 150|RD 125|RD 150|HD 190|HD 254|FD 110','Triumph':'Speed 400|Scrambler 400X|Street Triple|Trident 660|Tiger 900|Bonneville T120','BMW':'G 310 R|G 310 GS|F 750 GS|F 850 GS|R 1250 GS|S 1000 RR','Harley-Davidson':'Iron 883|Sportster S|Fat Boy|Street Glide|Road King|Softail Standard','Ducati':'Monster|Scrambler|Multistrada V4|Panigale V2|Panigale V4|DesertX','Sea-Doo':'Spark|GTI|GTX|RXT|RXP|Wake|Fish Pro','Yamaha WaveRunner':'EX|VX|FX|GP1800|VXR|SuperJet'},'Auto':{'Volkswagen':'Gol Trend|Gol|Voyage|Fox|Suran|Up!|Polo|Virtus|Vento|Golf|Bora|Passat|Tiguan|T-Cross|Taos|Nivus','Fiat':'Palio|Siena|Uno|Mobi|Argo|Cronos|Pulse|Punto|Linea|Idea|500|Fiorino|Doblo','Chevrolet':'Corsa|Classic|Celta|Onix|Prisma|Cruze|Tracker|Spin|Aveo|Meriva|Astra|Vectra|Agile|Sonic|Cobalt|Joy|Equinox','Ford':'Fiesta|Focus|Ka|Ecosport|Mondeo|Escort|Fusion|Kuga|Territory|Falcon|Taunus|Bronco Sport','Renault':'Clio|Logan|Sandero|Stepway|Duster|Kangoo|Megane|Fluence|Symbol|Captur|Kwid|Koleos|12|Renault 9','Peugeot':'206|207|208|307|308|408|2008|3008|504|Partner','Citroën':'C3|C4|C4 Cactus|C3 Aircross|C5|Berlingo|Xsara Picasso|Basalt','Toyota':'Etios|Yaris|Corolla|Corolla Cross|Camry|RAV4|Prius|Hilux|SW4','Nissan':'March|Versa|Sentra|Tiida|Kicks|Note|Qashqai|X-Trail','Honda':'Fit|City|Civic|Accord|HR-V|CR-V|WR-V','Hyundai':'i10|i30|Grand i10|Accent|Elantra|Tucson|Santa Fe|Creta|HB20|Kona','Kia':'Picanto|Rio|Cerato|Soul|Sportage|Sorento|Seltos|Carnival','Chery':'QQ|Tiggo 2|Tiggo 3|Tiggo 4|Tiggo 5|Tiggo 7|Arrizo 5','Suzuki':'Alto|Fun|Swift|Baleno|Celerio|Ignis|Vitara|Grand Vitara|Jimny|S-Cross','Jeep':'Renegade|Compass|Commander|Wrangler|Grand Cherokee','Mitsubishi':'Lancer|ASX|Outlander|Eclipse Cross','Mercedes-Benz':'Clase A|Clase C|Clase E|GLA|GLC','BMW':'Serie 1|Serie 3|Serie 5|X1|X3|X5','Audi':'A1|A3|A4|A6|Q3|Q5'},'Camioneta':{'Toyota':'Hilux|Hiace|SW4|Land Cruiser','Ford':'Ranger|Maverick|Transit|F-100|F-150|Courier','Volkswagen':'Amarok|Saveiro|Caddy|Transporter|Crafter','Chevrolet':'S10|Montana|Silverado|Trailblazer|D-20','Fiat':'Toro|Strada|Fiorino|Doblo|Ducato|Scudo','Renault':'Kangoo|Oroch|Alaskan|Master|Trafic','Nissan':'Frontier|NP300|X-Trail','Peugeot':'Partner|Expert|Boxer|Hoggar','Citroën':'Berlingo|Jumpy|Jumper','Mercedes-Benz':'Sprinter|Vito','Iveco':'Daily','Mitsubishi':'L200|Montero','Jeep':'Gladiator|Wrangler|Compass|Renegade|Commander','RAM':'1500|2500|Rampage','JAC':'T6|T8|Hunter'},'Camión':{'Mercedes-Benz':'LO 914|L 1114|L 1214|L 1318|L 1518|L 1620|LS 1634|1938|2638|Atego 1419|Atego 1721|Atego 1726|Atego 1730|Accelo 815|Accelo 1016|Axor 2036|Axor 2041|Actros 2651','Scania':'T112|T113|R 124|P 310|P 340|G 360|G 410|R 440|R 450|R 500','Iveco':'Daily 55C16|Daily 70C16|Eurocargo 170E22|Tector 170E22|Tector 240E28|Stralis 380|Stralis 460|Hi-Way 440|Trakker 410|Cursor 450','Volkswagen':'Delivery 9.170|Delivery 11.180|Worker 15.190|Constellation 17.280|Constellation 24.280|Constellation 25.420|Meteor 28.460','Ford':'F-4000|F-350|F-600|Cargo 815|Cargo 1319|Cargo 1721|Cargo 1722|Cargo 1730|Cargo 2429|Cargo 2629','Volvo':'FM 370|FM 440|FH 460|FH 500|FH 540|VM 270|VM 330|NL 10|NH 12','Agrale':'6000|8500|9200|10000|13000|14000|A8700|A10000','Hino':'300 816|500 FC|500 FG','Isuzu':'NKR|NPR|NQR|FTR|FVR','Dodge':'DP 400|DP 800|D-600|D-700'},'Tractor o cortacésped':{'John Deere':'5078E|5090E|5100E|6110J|6125J|6135J|X300|X350|X380|X500|Z355E|Z375R|S100|E100|D105|Gator XUV','Massey Ferguson':'MF 265|MF 275|MF 290|MF 292|MF 297|MF 399','Case IH':'Farmall 80|Farmall 90|Farmall 100|Maxxum 125|Puma 140|Puma 165|Puma 185|Magnum 340|Magnum 380','New Holland':'TL 75|TL 85|TD 80|TD 90|T5.110|T6.130|T7.215|T7.245','Pauny':'160 A|180 A|230 A|250 A|280 A|300 A','Zanello':'230|460|4200|4400|Up 100|Up 160','Deutz-Fahr':'Agrolux 70|Agrofarm 100|Agrofarm 410|Agrotron 120|Agrotron 150','Kubota':'B2420|L3301|L4701|M9540','Husqvarna':'LC 140|LC 153|LC 347V|TC 138|TS 142|YTH 18542','Honda':'HRX 217|HRR 216|HRS 216|HRU 216','Toro':'Recycler 21|Super Recycler|TimeCutter|Z Master','Stihl':'RM 248|RM 448|RM 545|RM 655','Cub Cadet':'XT1|XT2|LT42|LT46','Troy-Bilt':'Pony|Bronco|Super Bronco'}},
+get opciones(){var c=this.campos[this.paso];if(!c)return [];var b=this.B[this.d.tipo]||this.B.Auto;if(c.k==='marca')return Object.keys(b);if(c.k!=='modelo')return [];var m=(this.d.marca||'').trim().toLowerCase(),k=Object.keys(b).filter(function(x){return x.toLowerCase()===m})[0];if(k)return b[k].split('|');var a=[];Object.keys(b).forEach(function(x){b[x].split('|').forEach(function(y){if(a.indexOf(y)<0)a.push(y)})});return a},
+d:{tipo:'',marca:'',modelo:'',anio:'',problema:'',zona:''},
+tipos:['Moto','Auto','Camioneta','Camión','Tractor o cortacésped'],
+problemas:['No arranca o solo hace clic','Arranca con dificultad','Se descargó (luces o radio encendidos)','Quiero cambiarla antes de que falle','No estoy seguro'],
+campos:{1:{k:'marca',q:'¿De qué marca es?',ph:'Ej: Volkswagen',min:2,list:1},2:{k:'modelo',q:'¿Qué modelo es?',ph:'Ej: Gol Trend',min:1,list:1},3:{k:'anio',q:'¿De qué año es?',ph:'Ej: 2015',num:1},5:{k:'zona',q:'¿Dónde estás? Barrio o calle (opcional)',ph:'Ej: Barrio Norte',opt:1}},
+elegir:function(k,v){this.d[k]=v;this.err='';this.paso++},
+avanzar:function(){var c=this.campos[this.paso];if(!c)return;var v=String(this.d[c.k]||'').trim();this.d[c.k]=v;if(c.num){var a=parseInt(v,10);if(!(a>=1975&&a<=2027)){this.err='Ingresá un año válido, por ejemplo 2015.';return}}else if(!c.opt&&v.length<c.min){this.err='Completá este dato para seguir.';return}this.err='';this.paso++},
+atras:function(){if(this.paso>0)this.paso--;this.err=''},
+reiniciar:function(){this.paso=0;this.err='';this.d={tipo:'',marca:'',modelo:'',anio:'',problema:'',zona:''}},
+get rec(){return({'Moto':'12 V, de 5 a 12 Ah según la cilindrada','Auto':'12 V, de 45 a 65 Ah','Camioneta':'12 V, de 65 a 100 Ah (mayor capacidad si es diésel)','Camión':'12 V o 24 V según el equipo, de 100 a 180 Ah','Tractor o cortacésped':'12 V, de 18 a 100 Ah según la máquina'})[this.d.tipo]||''},
+get link(){var d=this.d,l=['Hola Fabio, me quedé sin batería. Estos son mis datos:','Tipo de vehículo: '+d.tipo,'Marca: '+d.marca,'Modelo: '+d.modelo,'Año: '+d.anio,'Problema: '+d.problema,'Batería orientativa: '+this.rec];if(d.zona)l.push('Ubicación: '+d.zona);l.push('(Enviado desde el asistente de la web)');return 'https://wa.me/5492392515040?text='+l.map(function(x){return encodeURIComponent(x)}).join('%0A')}}});
+});
+(function(){
+  try{
+    var els=document.querySelectorAll('.rv');var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;els.forEach(function(e){var i=Array.prototype.indexOf.call(e.parentNode.children,e);e.style.transitionDelay=Math.min(i,5)*90+'ms';if(!rm){if(e.matches('h2'))e.classList.add('fx-w');else if(e.matches('article'))e.classList.add(i%2?'fx-r':'fx-l');else if(e.matches('.grid')||e.querySelector('.reel'))e.classList.add('fx-z');else if(e.matches('#pata .rv,#fabio .rv'))e.classList.add(i%2?'fx-r':'fx-l')}});var pr=document.getElementById('progreso'),gl=document.getElementById('glow'),lg=document.querySelector('#inicio .logo-svg'),hd=document.getElementById('top'),tk=false;function fr(){var y=window.scrollY||0,h=document.documentElement.scrollHeight-innerHeight;pr.style.transform='scaleX('+(h>0?Math.min(y/h,1):0)+')';if(gl&&!rm)gl.style.transform='translateY('+(y*.25)+'px)';if(lg&&!rm&&y<1000)lg.style.transform='translateY('+(y*.1)+'px) scale('+Math.max(.88,1-y/5000)+')';hd.classList.toggle('scrolled',y>10);tk=false}window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(fr)}},{passive:true});fr();
+    if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+    els.forEach(function(e){io.observe(e)});
+  }catch(e){document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')})}
+})();
+</script>
+<script>
+(function(){
+var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,EMB=window!==top&&innerHeight>=document.documentElement.scrollHeight-8,L=[],M=[].slice.call(document.querySelectorAll('.marq')),H=[].slice.call(document.querySelectorAll('#inicio h1,#inicio h1 ~ *'));
+document.querySelectorAll('.rv').forEach(function(e){var i=[].indexOf.call(e.parentNode.children,e),t='up';e.classList.remove('rv','in','fx-l','fx-r','fx-z','fx-w');e.style.transitionDelay='';if(rm||e.closest('#inicio'))return;if(e.matches('h2'))t='w';else if(e.matches('article')||e.matches('#pata *,#fabio *'))t=i%2?'r':'l';else if(e.matches('.grid')||e.querySelector('.reel'))t='z';L.push({e:e,t:t,d:Math.min(i,4)*35})});
+function cl(x){return x<0?0:x>1?1:x}
+function up(){try{var vh=innerHeight,y=scrollY||0;
+L.forEach(function(o){var r=o.e.getBoundingClientRect(),p=EMB?(o.r||0):cl((vh*.96-r.top-o.d)/(vh*.42)),q=1-p,s=o.e.style;if(o.t==='w'){s.opacity=1;s.clipPath='inset(-10px '+q*100+'% -10px -20px)';s.transform='translateX('+(-q*40)+'px)';return}s.opacity=p;s.transform=o.t==='l'?'translateX('+(-q*110)+'px) rotate('+(-q*3)+'deg)':o.t==='r'?'translateX('+(q*110)+'px) rotate('+(q*3)+'deg)':o.t==='z'?'scale('+(.75+.25*p)+')':'translateY('+q*70+'px)'});
+M.forEach(function(m){var r=m.parentNode.getBoundingClientRect();m.style.transform='translateX('+(m.getAttribute('data-dir')*(vh-r.top)*.45)+'px)'});
+if(!rm&&y<1000)H.forEach(function(el,k){el.style.transform='translateY('+(y*(.1+k*.05))+'px)';el.style.opacity=Math.max(0,1-y/(650+k*120))})}catch(x){L.forEach(function(o){o.e.style.opacity='';o.e.style.transform='';o.e.style.clipPath=''})}}
+var tk=false;addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(function(){up();tk=false})}},{passive:true});addEventListener('resize',up);up();
+if(EMB&&'IntersectionObserver' in window){var th=[];for(var k=0;k<=20;k++)th.push(k/20);var io=new IntersectionObserver(function(en){en.forEach(function(x){for(var j=0;j<L.length;j++)if(L[j].e===x.target)L[j].r=cl(x.intersectionRatio*2.5)});up()},{threshold:th});L.forEach(function(o){io.observe(o.e)})}
+})();
+</script>
+</body>
+</html>
